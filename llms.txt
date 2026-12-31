@@ -1,0 +1,11 @@
+# Barkha Medical Store
+
+> Barkha Medical Store is a medical store at B-Block Chauraha, Indira Nagar, Lucknow. Open Monday to Saturday, 8:00 AM to 10:30 PM. Closed on Sunday.
+
+Barkha Medical Store is a local business.
+Address: Shop No. 3, Friends Market, B-Block Chauraha, B- Block Chauraha, Indira Nagar, Lucknow, Uttar Pradesh 226016, India
+Phone: +91 99185 93717
+Elsewhere: https://www.google.com/maps/search/?api=1&query=Barkha%20Medical%20Store&query_place_id=ChIJCXChsVP9mzkRt5ColM7CMCE
+
+## Pages
+
